@@ -309,5 +309,4 @@ text{font-family:${MONO}}
 }
 
 fs.writeFileSync(path.join(ROOT, 'assets/hero-dark.svg'), build('dark'));
-fs.writeFileSync(path.join(ROOT, 'assets/hero-light.svg'), build('light'));
-console.log(`built terminal hero svg: ${W}x${H}, stats=${JSON.stringify(STATS)}`);
+console.log(`built dark terminal hero svg: ${W}x${H}, stats=${JSON.stringify(STATS)}`);

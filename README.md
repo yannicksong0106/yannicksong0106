@@ -1,15 +1,10 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="yannicksong0106 — terminal profile" width="880">
-</picture>
+<img src="assets/hero-dark.svg" alt="yannicksong0106 — terminal profile" width="880">
 
 </div>
 
-```sh
-$ cat ~/about.txt
-```
+### `$ cat ~/about.txt`
 
 > **yannicksong0106**，屎山代码生产者。
 >
@@ -32,9 +27,7 @@ $ cat ~/about.txt
 
 </details>
 
-```sh
-$ echo $CONTACT
-```
+### `$ echo $CONTACT`
 
 - **Email** — [yannicksong0106@163.com](mailto:yannicksong0106@163.com)
 - **GitHub** — [@yannicksong0106](https://github.com/yannicksong0106) · [Issues](https://github.com/yannicksong0106/yannicksong0106/issues)
@@ -42,5 +35,5 @@ $ echo $CONTACT
 ---
 
 <div align="center">
-  <sub><code>tty0</code> · stats auto-refreshed daily via GitHub Actions · dark / light adaptive</sub>
+  <sub><code>tty0</code> · stats auto-refreshed daily via GitHub Actions</sub>
 </div>
