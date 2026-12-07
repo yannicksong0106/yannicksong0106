@@ -86,7 +86,7 @@ text{font-family:ui-monospace,'JetBrains Mono','Cascadia Code','SF Mono',Menlo,C
 <rect y="372" width="880" height="1" fill="#262f3d"/>
 <text x="24" y="397" class="cmd"><tspan fill="#9ece6a" font-weight="700">❯</tspan><tspan fill="#7dcfff"> ~</tspan><tspan fill="#6e7681"> $ </tspan></text>
 <rect x="73" y="386" width="7.5" height="14" rx="1.5" fill="#7aa2f7" class="cur"/>
-<text x="856" y="397" text-anchor="end" class="tag">utf-8  ·  lf  ·  synced 2026-12-06</text>
+<text x="856" y="397" text-anchor="end" class="tag">utf-8  ·  lf  ·  synced 2026-12-07</text>
 </g>
 <rect x="0.5" y="0.5" width="879" height="413" rx="12" fill="none" stroke="#30363d"/>
 </svg>
